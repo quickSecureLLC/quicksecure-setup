@@ -18,6 +18,7 @@ brew "tree"
 brew "ripgrep"              # Fast grep (rg)
 brew "fd"                   # Fast find
 brew "fzf"                  # Fuzzy finder
+cask "claude-code"         # Anthropic's Claude Code CLI
 
 # Cloud / Infrastructure
 brew "awscli"              # aws sso login, ECS, RDS, ElastiCache access
